@@ -231,7 +231,7 @@
 .gallery__image {
   display: block;
   inline-size: 100%;
-  block-size: 100%;
+  block-size: auto;
   object-fit: cover;
   object-position: center;
 }
@@ -249,10 +249,6 @@
 /* Планшетная версия */
 
 @media (width >=768px) {
-  .page {
-    --page-padding: 20px;
-  }
-
   .header,
   .footer {
     min-block-size: 768px;
@@ -321,6 +317,10 @@
   .gallery__image--street {
     grid-column: 2 / 4;
     grid-row: 3;
+  }
+
+  .gallery__image {
+    block-size: 100%;
   }
 }
 
