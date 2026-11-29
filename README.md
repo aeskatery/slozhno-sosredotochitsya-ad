@@ -26,3 +26,6 @@
 Откройте файл `index.html` в браузере или запустите проект с помощью расширения Live Server в Visual Studio Code.
 
 Установка дополнительных зависимостей не требуется.
+
+## Ссылка на репозиторий
+    https://github.com/aeskatery/slozhno-sosredotochitsya-ad
