@@ -159,12 +159,6 @@
   gap: 20px;
 }
 
-.content__section-title {
-  color: var(--section-title-color);
-  font-size: inherit;
-  font-weight: 700;
-}
-
 .content__cards {
   display: grid;
   gap: 20px;
@@ -178,21 +172,15 @@
   align-content: start;
 }
 
-.card__title {
-  font-size: inherit;
-  font-weight: 700;
-}
-
-.content__subtitle {
-  font-size: inherit;
-  font-weight: 700;
-}
-
 .card__title--regular {
   font-weight: 400;
 }
 
 /* Ссылки в тексте */
+
+.content__section-title {
+  color: var(--section-title-color);
+}
 
 .content__link {
   text-decoration: none;
@@ -211,16 +199,22 @@
   outline: 1px solid currentColor;
 }
 
+.content__section-title,
+.card__title,
+.content__subtitle,
+.gallery__title {
+  font-size: inherit;
+  font-weight: 700;
+}
+.card__title--regular {
+  font-weight: 400;
+}
+
 /* Галерея изображений */
 
 .gallery {
   display: grid;
   gap: 10px;
-}
-
-.gallery__title {
-  font-size: inherit;
-  font-weight: 700;
 }
 
 .gallery__images {
@@ -248,7 +242,7 @@
 
 /* Планшетная версия */
 
-@media (width >=768px) {
+@media (width >= 768px) {
   .header,
   .footer {
     min-block-size: 768px;
@@ -326,7 +320,7 @@
 
 /* Десктопная версия */
 
-@media (width >=1024px) {
+@media (width >= 1024px) {
   .header__theme-menu {
     justify-self: center;
     align-self: start;
