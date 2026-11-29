@@ -120,15 +120,21 @@
   border-block-end-color: currentColor;
 }
 
-/* Главный заголовок */
-
-.header__title {
-  align-self: center;
+.header__title,
+.footer__title {
   color: var(--title-color);
   font-size: clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem);
   font-weight: 700;
   line-height: 0.825;
+}
+
+.header__title {
+  align-self: center;
   text-shadow: 4px 4px 0 var(--accent-color);
+}
+
+.footer__title {
+  text-shadow: 2px 2px 0 var(--accent-color);
 }
 
 /* Описание в шапке */
@@ -230,6 +236,16 @@
   object-position: center;
 }
 
+/* Подвал страницы */
+
+.footer {
+  display: grid;
+  place-items: center;
+  min-block-size: 668px;
+  block-size: 100vh;
+  padding: var(--page-padding);
+}
+
 /* Планшетная версия */
 
 @media (width >=768px) {
@@ -237,13 +253,18 @@
     --page-padding: 20px;
   }
 
-  .header {
+  .header,
+  .footer {
     min-block-size: 768px;
+  }
+
+  .header__title,
+  .footer__title {
+    font-size: clamp(7.5rem, 0.5625rem + 14.4531vw, 9.8125rem);
   }
 
   .header__title {
     margin-inline-start: calc(-1 * var(--page-padding));
-    font-size: clamp(7.5rem, 0.5625rem + 14.4531vw, 9.8125rem);
   }
 
   .header__description {
