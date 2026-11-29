@@ -136,3 +136,36 @@
   align-self: center;
   font-weight: 700;
 }
+/* Планшетная версия */
+
+@media (width >= 768px) {
+  .page {
+    --page-padding: 20px;
+  }
+
+  .header {
+    min-block-size: 768px;
+  }
+
+  .header__title {
+    margin-inline-start: calc(-1 * var(--page-padding));
+    font-size: clamp(7.5rem, 0.5625rem + 14.4531vw, 9.8125rem);
+  }
+
+  .header__description {
+    justify-self: end;
+    inline-size: 50%;
+  }
+}
+/* Десктопная версия */
+
+@media (width >= 1024px) {
+  .header__theme-menu {
+    justify-self: center;
+    align-self: start;
+  }
+
+  .header__theme-menu-list {
+    flex-direction: row;
+  }
+}
