@@ -17,6 +17,8 @@
   --button-hover-color: rgb(255 0 112 / 40%);
 
   --page-padding: 10px;
+
+  --rec-display: flex;
 }
 
 @media (width >= 768px) {

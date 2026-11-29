@@ -64,7 +64,7 @@
   position: absolute;
   inset-block-start: var(--page-padding, 10px);
   inset-inline-end: calc(var(--page-padding, 10px) + 9px);
-  display: flex;
+  display: var(--rec-display, flex);
   align-items: center;
   gap: 10px;
   color: var(--decor-color);
